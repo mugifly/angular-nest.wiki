@@ -31,6 +31,7 @@ By executing the above command, `package.json` should modified like this now:
     }
   }
 }
+```
 
 ### Husky
 
