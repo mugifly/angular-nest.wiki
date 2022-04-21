@@ -2,22 +2,27 @@
 
 This application can be deployed on Heroku with/without Docker.
 
-## without Docker (`Heroku-*` stack) 
+## without Docker ([`Heroku-*` stack](https://devcenter.heroku.com/articles/stack)) 
 
 The advantage of this method is that it can be deployed fast.
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/mugifly/angular-nest)
+To deploy using this method, you just [fork this repository](https://github.com/mugifly/angular-nest/fork).
+
+Then, please navigate to `https://heroku.com/deploy?template=https://github.com/YOUR_GITHUB_NAME/YOUR_REPOSITORY_NAME/tree/master`
 
 
 ## with Docker (`Container` stack)
 
 The advantage of this method is that you can install various dependent packages and native modules, using the apt command and other methods.
 
+To deploy using this method, first [fork this repository](https://github.com/mugifly/angular-nest/fork).
+
+Then, please edit, commit and push the 2 files in your repository as follows:
+
 `app.json`:
 ```app.json
 {
   "name": "angular-nest",
-  "repository": "https://github.com/mugifly/angular-nest",
   "env": {},
   "addons": [],
   "stack": "container"
@@ -30,3 +35,11 @@ build:
   docker:
     web: Dockerfile
 ```
+
+Then, navigate to `https://heroku.com/deploy?template=https://github.com/YOUR_GITHUB_NAME/YOUR_REPOSITORY_NAME/tree/master`
+
+
+## References
+
+* https://devcenter.heroku.com/articles/heroku-button
+* https://devcenter.heroku.com/articles/stack
