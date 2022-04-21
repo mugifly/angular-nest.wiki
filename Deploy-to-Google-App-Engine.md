@@ -51,6 +51,11 @@ client/src/.api-client/
 server/dist/
 ```
 
+Then, execute the follwing command on your project directory. By execute this command, [`gcp-build` script](https://cloud.google.com/appengine/docs/standard/nodejs/running-custom-build-step) will be added to `package.json`.
+```
+$ npm set-script gcp-build "npm run build"
+```
+
 After that, execute the following commands. (If you haven't already installed the `gcloud` command, install it from https://cloud.google.com/sdk/docs/install)
 ```
 $ gcloud app deploy --project=YOUR_PROJECT_ID
