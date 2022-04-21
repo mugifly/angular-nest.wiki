@@ -2,10 +2,10 @@
 
 This template application can be deployed with either of the following methods:
 
-* `Heroku` stack and [Node.js buildpack](https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-nodejs) -- without Docker:
+* `Heroku` stack and [Node.js buildpack](https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-nodejs) (without Docker):
     * Pros.
         * Easy to deploy in a short build time.
-* `Container` stack -- with Docker :
+* `Container` stack (with Docker):
     * Pros.
         * You can install various dependent packages and native modules, using the `apt` command and other methods.
 
