@@ -1,6 +1,10 @@
 Welcome to the angular-nest wiki!
 This Wiki provides additional information for [README](https://github.com/mugifly/angular-nest/blob/master/README.md).
 
+## Concept
+
+- As much as possible, I keep the state of the source code just scaffolded by Angular CLI (@angular/cli) and Nest CLI (@nestjs/cli).
+
 
 ## Variations
 
