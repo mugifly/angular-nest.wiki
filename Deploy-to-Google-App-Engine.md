@@ -1,0 +1,35 @@
+# Deploy to Google App Engine
+
+## without Docker (Node.js runtime for Standard environment)
+https://cloud.google.com/appengine/docs/standard/nodejs
+
+Firstly, create your project on [Google Cloud Platform](https://console.cloud.google.com/), and please remember your Project ID.
+
+Then, enable `Cloud Build API` and Billing on console:
+`https://console.cloud.google.com/apis/library/cloudbuild.googleapis.com?project=%YOUR_PROJECT_ID%`
+
+NOTE: The following settings are set to fit in the free tier, but you need to enable the billing setting. However, it may not be free depending on the state of your project. In any case, I don't any guaranteed.
+
+Then, please make the following files.
+`app.yaml`:
+```
+runtime: nodejs16
+
+instance_class: F1
+
+handlers:
+- url: /.*
+  secure: always
+  redirect_http_response_code: 301
+  script: auto
+```
+
+After that, execute the following commands. (If you haven't already installed the `gcloud` command, install it from https://cloud.google.com/sdk/docs/install)
+```
+$ gcloud app deploy --project=YOUR_PROJECT_ID
+```
+
+
+## with Docker
+
+ #TODO
