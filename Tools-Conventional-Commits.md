@@ -23,7 +23,25 @@ Let use it to write commit messages with following to Conventional Commits.
 ```
 $ npm install --save-dev commitizen
 $ npx commitizen init cz-conventional-changelog --save-dev --save-exact
+$ npm set-script commit "cz"
 ```
+
+By executing the above commands, the `package.json` should modified like this now:
+```
+  ...
+  "scripts": {
+    ...
+    "commit": "cz"
+  },
+  ...
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog"
+    }
+  }
+}
+```
+Now, you can use the input assistance by Commitizen by execute `npm run commit` command, when you writing a commit message.
 
 ### Commitlint
 
@@ -36,16 +54,22 @@ even if you write a commit message without using Commitizen.
 $ npm install --save-dev @commitlint/{config-conventional,cli}
 ```
 
-By executing the above commands, `package.json` should modified like this now:
+Then, open the `package.json` and insert the `commitlint` field as follows:
 ```
   ...
   "config": {
     "commitizen": {
       "path": "./node_modules/cz-conventional-changelog"
     }
+  },
+  "commitlint": {
+    "extends": [
+      "@commitlint/config-conventional"
+    ]
   }
 }
 ```
+
 
 ### Husky
 
@@ -61,7 +85,7 @@ $ npm run prepare
 $ npx husky add .husky/commit-msg 'npx --no-install commitlint --edit "$1"'
 ```
 
-By executing the above commands, `.husky/commit-msg` should modified like this now:
+By executing the above commands, the `.husky/commit-msg` should modified like this now:
 ```
 #!/bin/sh
 . "$(dirname "$0")/_/husky.sh"
