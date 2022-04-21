@@ -1,19 +1,22 @@
 # Deploy to Heroku
 
-This application can be deployed on Heroku with/without Docker.
+This template application can be deployed with either of the following methods:
 
-## without Docker (`Heroku-*` stack and [Node.js buildpack](https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-nodejs)) 
+* `Heroku` stack and [Node.js buildpack](https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-nodejs) -- without Docker:
+    * Pros.
+        * Easy to deploy in a short build time.
+* `Container` stack -- with Docker :
+    * Pros.
+        * You can install various dependent packages and native modules, using the `apt` command and other methods.
 
-The advantage of this method is that it can be easily deployed with less build time.
+## `Heroku` stack and Node.js buildpack
 
 To deploy using this method, you just [fork this repository](https://github.com/mugifly/angular-nest/fork).
 
 Then, please navigate to `https://heroku.com/deploy?template=https://github.com/YOUR_GITHUB_NAME/YOUR_REPOSITORY_NAME/tree/master`
 
 
-## with Docker (`Container` stack)
-
-The advantage of this method is that you can install various dependent packages and native modules, using the apt command and other methods.
+## `Container` stack (with Docker)
 
 To deploy using this method, first [fork this repository](https://github.com/mugifly/angular-nest/fork).
 
@@ -42,4 +45,4 @@ Then, navigate to `https://heroku.com/deploy?template=https://github.com/YOUR_GI
 ## References
 
 * https://devcenter.heroku.com/articles/heroku-button
-* https://devcenter.heroku.com/articles/stack - About "Heroku-*" stack and "Container" stack.
+* https://devcenter.heroku.com/articles/stack - About "Heroku" stack and "Container" stack.
