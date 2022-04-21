@@ -42,4 +42,4 @@ Then, navigate to `https://heroku.com/deploy?template=https://github.com/YOUR_GI
 ## References
 
 * https://devcenter.heroku.com/articles/heroku-button
-* https://devcenter.heroku.com/articles/stack
+* https://devcenter.heroku.com/articles/stack - About "Heroku-*" stack and "Container" stack.
