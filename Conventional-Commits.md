@@ -1,10 +1,24 @@
+# Conventional Commit
+
+A specification for adding human and machine readable meaning to commit messages
+
+* https://www.conventionalcommits.org/en/v1.0.0/
+* https://www.conventionalcommits.org/ja/v1.0.0/
+
 
 ## Installation
 
+You can using Conventional Commits in your repository using the following 3 tools:
+
+* Commitizen
+* Commitlint
+* Husky
+
 ### Commitizen
 
-Commitizen is a CLI utility that helps you write commit messages.
-Let use it to write commit messages based on Conventional Commits.
+Commitizen is a CLI utility that helps you in typing when writing a commit message.
+
+Let use it to write commit messages with following to Conventional Commits.
 
 ```
 $ npm install --save-dev commitizen
@@ -15,14 +29,14 @@ $ npx commitizen init cz-conventional-changelog --save-dev --save-exact
 
 Commitlint is a Linter for commit messages.
 
-Let use it to check that you are following Conventional Commits,
-even if you write a commit comment without using Commitizen.
+Let use it to check that you are following Conventional Commits rules,
+even if you write a commit message without using Commitizen.
 
 ```
 $ npm install --save-dev @commitlint/{config-conventional,cli}
 ```
 
-By executing the above command, `package.json` should modified like this now:
+By executing the above commands, `package.json` should modified like this now:
 ```
   ...
   "config": {
@@ -36,7 +50,8 @@ By executing the above command, `package.json` should modified like this now:
 ### Husky
 
 Husky is a hook tool for Git.
-We use it to execute commitlint when you write a commit message in the repository.
+
+Let use it to execute commitlint when you write a commit message in the repository.
 
 ```
 $ npm install --save-dev husky
@@ -46,7 +61,7 @@ $ npm run prepare
 $ npx husky add .husky/commit-msg 'npx --no-install commitlint --edit "$1"'
 ```
 
-By executing the above command, `.husky/commit-msg` should modified like this now:
+By executing the above commands, `.husky/commit-msg` should modified like this now:
 ```
 #!/bin/sh
 . "$(dirname "$0")/_/husky.sh"
