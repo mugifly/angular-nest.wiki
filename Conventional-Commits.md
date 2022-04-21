@@ -1,4 +1,4 @@
-# Conventional Commit
+## What is Conventional Commits?
 
 A specification for adding human and machine readable meaning to commit messages
 
