@@ -20,4 +20,4 @@ This Wiki provides additional information for [README](https://github.com/mugifl
 
 ## Tools
 
-- [Conventional Commits](Conventional-Commits)
+- [Conventional Commits](Tools-Conventional-Commits)
