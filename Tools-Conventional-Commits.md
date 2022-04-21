@@ -71,7 +71,7 @@ Then, open the `package.json` and insert the `commitlint` field as follows:
 ```
 
 
-### Husky
+### Husky (v7)
 
 Husky is a hook tool for Git.
 
