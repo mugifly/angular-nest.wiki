@@ -20,7 +20,8 @@ Then, enable `Cloud Build API` and Billing on console:
 
 NOTE: The following settings are set to fit in the free tier, but you need to enable the billing setting. However, it may not be free depending on the state of your project. In any case, I don't any guaranteed.
 
-Then, please make the following files.
+Then, please make the following 3 files.
+
 `app.yaml`:
 ```
 runtime: nodejs16
@@ -32,6 +33,22 @@ handlers:
   secure: always
   redirect_http_response_code: 301
   script: auto
+```
+
+`.gcloudignore`:
+```
+.gcloudignore
+
+.git
+.gitignore
+
+# Node.js dependencies:
+node_modules/
+
+# Build files
+client/dist/
+client/src/.api-client/
+server/dist/
 ```
 
 After that, execute the following commands. (If you haven't already installed the `gcloud` command, install it from https://cloud.google.com/sdk/docs/install)
