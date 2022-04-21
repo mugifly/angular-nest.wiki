@@ -2,11 +2,11 @@
 
 This template application can be deployed with either of the following methods:
 
-* without Docker (Node.js runtime for Standard environment)
+* without Docker (Node.js runtime for Standard environment):
     * Pros.
         * Easy to deploy in a short build time.
         * If some conditions, you can use the [free tier](https://cloud.google.com/appengine/pricing).
-* with Docker (Flexible environment)
+* with Docker (Flexible environment):
     * Pros.
         * You can install various dependent packages and native modules, using the apt command and other methods.
 
