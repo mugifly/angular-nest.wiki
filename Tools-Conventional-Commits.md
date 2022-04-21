@@ -86,7 +86,7 @@ $ npx husky add .husky/commit-msg 'npx --no-install commitlint --edit "$1"'
 ```
 
 By executing the above commands, the `.husky/commit-msg` should modified like this now:
-```
+```sh
 #!/bin/sh
 . "$(dirname "$0")/_/husky.sh"
 
