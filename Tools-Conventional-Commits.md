@@ -79,10 +79,12 @@ Let use it to execute commitlint when you write a commit message in the reposito
 
 ```
 $ npm install --save-dev husky
-$ npm set-script prepare "husky install"
+
+$ npm set-script prepare "node --eval 'process.exit(process.env.NODE_ENV == \"production\" ? 0 : 1)' || husky install"
 $ npm run prepare
 
 $ npx husky add .husky/commit-msg 'npx --no-install commitlint --edit "$1"'
+
 ```
 
 By executing the above commands, the `.husky/commit-msg` should modified like this now:
@@ -92,3 +94,17 @@ By executing the above commands, the `.husky/commit-msg` should modified like th
 
 npx --no-install commitlint --edit "$1"
 ```
+
+And, `package.json` should modified like this:
+```
+{
+  ...
+  "scripts": {
+    ...
+    
+    "prepare": "node --eval 'process.exit(process.env.NODE_ENV == \"production\" ? 0 : 1)' || husky install"
+  },
+  ...
+```
+
+NOTE: To works it properly in the production environment, It will be changed command depending whether the environment (NODE_ENV variable) is production.
