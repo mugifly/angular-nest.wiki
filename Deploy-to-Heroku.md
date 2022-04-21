@@ -19,7 +19,7 @@ To deploy using this method, first [fork this repository](https://github.com/mug
 
 Then, please edit, commit and push the 2 files in your repository as follows:
 
-`app.json`:
+[`app.json`](https://github.com/mugifly/angular-nest/blob/master/app.json):
 ```app.json
 {
   "name": "angular-nest",
@@ -29,7 +29,7 @@ Then, please edit, commit and push the 2 files in your repository as follows:
 }
 ```
 
-`heroku.yml`:
+[`heroku.yml`](https://github.com/mugifly/angular-nest/blob/master/heroku.yml):
 ```heroku.yml
 build:
   docker:
