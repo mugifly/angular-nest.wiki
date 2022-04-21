@@ -8,6 +8,6 @@ Welcome to the angular-nest wiki!
 
 ## Deployments
 
-- [Heroku](Deploy-to-Heroku)
+- [Heroku](Deploy-to-Heroku) - with/without Docker
 - [Firebase](Deploy-to-Firebase)
 - [Google App Engine](Deploy-to-Google-App-Engine)
