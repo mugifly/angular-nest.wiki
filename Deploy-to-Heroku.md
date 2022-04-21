@@ -4,7 +4,7 @@ This application can be deployed on Heroku with/without Docker.
 
 ## without Docker (`Heroku-*` stack and [Node.js buildpack](https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-nodejs)) 
 
-The advantage of this method is that it can be deployed with few build time.
+The advantage of this method is that it can be easily deployed with less build time.
 
 To deploy using this method, you just [fork this repository](https://github.com/mugifly/angular-nest/fork).
 
