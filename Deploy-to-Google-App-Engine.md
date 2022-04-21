@@ -20,9 +20,9 @@ Firstly, create your project on [Google Cloud Platform](https://console.cloud.go
 Then, enable `Cloud Build API` and Billing on console:
 `https://console.cloud.google.com/apis/library/cloudbuild.googleapis.com?project=%YOUR_PROJECT_ID%`
 
-NOTE: The following settings are set to fit in the free tier, but you need to enable the billing setting. However, it may not be free depending on the state of your project. In any case, I don't any guaranteed.
+NOTE: The following settings are set to fit in the free tier, but you need to enable the Billing on your project. Also, it may not be free depending on the state of your project. In any case, I don't any guaranteed.
 
-Then, please make the following 3 files to your project directory.
+Then, please make the following 2 files to your project directory.
 
 `app.yaml`:
 ```
