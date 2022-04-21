@@ -18,6 +18,6 @@ This Wiki provides additional information for [README](https://github.com/mugifl
 - Firebase
 - [Google App Engine](Deploy-to-Google-App-Engine) - with/without Docker
 
-## Recommends
+## Tools
 
 - [Conventional Commits](Conventional-Commits)
