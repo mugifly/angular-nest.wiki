@@ -1,4 +1,6 @@
 Welcome to the angular-nest wiki!
+This Wiki provides additional information for [README](https://github.com/mugifly/angular-nest/blob/master/README.md).
+
 
 ## Variations
 
