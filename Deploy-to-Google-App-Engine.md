@@ -10,7 +10,7 @@ This template application can be deployed with either of the following methods:
     * Pros.
         * You can install various dependent packages and native modules, using the apt command and other methods.
 
-## without Docker (Node.js runtime for Standard environment)
+## Node.js runtime for Standard environment (without Docker)
 https://cloud.google.com/appengine/docs/standard/nodejs
 
 Firstly, create your project on [Google Cloud Platform](https://console.cloud.google.com/), and please remember your Project ID.
@@ -40,6 +40,6 @@ $ gcloud app deploy --project=YOUR_PROJECT_ID
 ```
 
 
-## with Docker
+## Flexible environment (with Docker)
 
  #TODO
