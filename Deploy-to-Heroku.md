@@ -1,5 +1,7 @@
 # Deploy to Heroku
 
+## Overview
+
 This template application can be deployed with either of the following methods:
 
 * `Heroku` stack and [Node.js buildpack](https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-nodejs) (without Docker):
