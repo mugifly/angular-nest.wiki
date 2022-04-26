@@ -17,7 +17,7 @@ Other files were just scaffolded by Angular CLI (@angular/cli) and Nest CLI (@ne
     * *Other files were just scaffolded by Angular CLI (@angular/cli).*
 * `server/`  -  Backend application (NestJS)
     * `main.ts` -- Modified this file to set the backend API endpoint to `/api`, and also publish the API documentation in `/api/docs`.
-    * `material.module.ts`  --  Import all modules to make working with Angular Material easier. However, If necessary, please reduce this file and import each module individually.
+    * `material.module.ts`  --  Import all modules to make working with Angular Material easier. However, you can also reduce this file and import each module individually.
     * `openapi-doc-generator.ts` -- Glue between ng-openapi-gen and NestJS
     * *Other files were just scaffolded by Nest CLI (@nestjs/cli).*
 * `.dockerignore` -- Definition of files excluded in Docker builds. This file is only used when deploying (as production) with Docker.
