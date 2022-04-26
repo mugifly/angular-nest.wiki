@@ -5,7 +5,7 @@ In this page, only the files specific to this project will be explained with com
 Other files were just scaffolded by Angular CLI (@angular/cli) and Nest CLI (@nestjs/cli).
 
 * .github/
-    * workflows/
+    * workflows/ -- Workflows of GitHub Actions 
 * .utils/
     * api-client-generator-launcher.js  -- Glue between ng-openapi-gen and NestJS
 * client/ -  Source-code of frontend application (Angular)
