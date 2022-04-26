@@ -2,7 +2,7 @@
 
 ## Overview
 
-Example: https://angular-nest.onrender.com/
+Deployed example: https://angular-nest.onrender.com/
 
 This template application can be deployed to [Render](https://render.com/) (Render.com) with either of the following methods:
 
