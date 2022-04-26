@@ -1,6 +1,6 @@
-# Deploy to Heroku
+# Deploy to Render
 
-This template application can be deployed with either of the following methods:
+This template application can be deployed to [Render](https://render.com/) (Render.com) with either of the following methods:
 
 * [`node` environment](https://render.com/docs/native-environments#support-languages-and-runtimes) (without Docker):
     * Pros.
