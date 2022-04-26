@@ -15,6 +15,7 @@ This Wiki provides additional information for [README](https://github.com/mugifl
 ## Deployments
 
 - [Heroku](Deploy-to-Heroku) - with/without Docker
+- [Render](Deploy-to-Render) - with/without Render
 - [Google App Engine](Deploy-to-Google-App-Engine) - with/without Docker
 - Firebase
 
