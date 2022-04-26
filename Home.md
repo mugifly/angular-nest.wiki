@@ -4,6 +4,7 @@ This Wiki provides additional information for [README](https://github.com/mugifl
 ## Concept
 
 - As much as possible, I keep the state of the source code just scaffolded by Angular CLI (@angular/cli) and Nest CLI (@nestjs/cli).
+　　　　- NOTE: A description of the modified file can be found at [Files](Files).
 
 
 ## Variations
