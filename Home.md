@@ -15,7 +15,7 @@ This Wiki provides additional information for [README](https://github.com/mugifl
 
 
 - [Files](Files) -- Structure of the files and the directories.
-- [CLI Commands](https://github.com/mugifly/angular-nest/blob/master/README.md#CLI Commands) -- Available commands.
+- [CLI Commands](https://github.com/mugifly/angular-nest#cli-commands) -- Available commands.
 
 ## Deployment
 
