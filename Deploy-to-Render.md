@@ -22,5 +22,4 @@ Then, please navigate to `https://render.com/deploy?repo=https://github.com/YOUR
 
 ## References
 
-* https://devcenter.heroku.com/articles/heroku-button
-* https://devcenter.heroku.com/articles/stack - About "Heroku" stack and "Container" stack.
+* https://render.com/docs/deploy-to-render
