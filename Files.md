@@ -3,9 +3,9 @@
 * .github/
     * workflows/
 * .utils/
-    * api-client-generator-launcher.js
+    * api-client-generator-launcher.js  -- Glue between ng-openapi-gen with NestJS
 * client/ -  Source-code of frontend application (Angular)
-    .proxy.conf.json
+    * .proxy.conf.json
 * server/  -  Source-code of backend application (NestJS)
 * .dockerignore
 * .editorconfig
