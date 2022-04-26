@@ -1,7 +1,6 @@
 # Files
 
 In this page, only the files specific to this project will be explained with comment.
-
 Other files were just scaffolded by Angular CLI (@angular/cli) and Nest CLI (@nestjs/cli).
 
 * .github/
