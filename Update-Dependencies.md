@@ -11,9 +11,15 @@ Additionally, the official [Angular Update Guide](https://update.angular.io/) ma
 Run the following command, then commit the changed files to your repository.
 ```
 $ npm run ng update @angular/core@14 @angular/cli@14
+
+$ git add -u
+$ git commit
 ```
 
 Additionally, if you're also using Angular Material, run the following command as well:
 ```
 $ npm run ng update @angular/material@14
+
+$ git add -u
+$ git commit
 ```
