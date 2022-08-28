@@ -1,9 +1,10 @@
 # Update Dependencies
 
 ## Angular
-Here's how to update Angular in a project based on the angular-nest project. 
+Here's how to update Angular in a project based on the [angular-nest](https://github.com/mugifly/angular-nest) project. 
 
 Additionally, the official [Angular Update Guide](https://update.angular.io/) may also helpful.
+
 
 ### v13 -> v14
 
