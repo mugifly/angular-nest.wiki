@@ -13,14 +13,14 @@ This template application can be deployed with either of the following methods:
 
 ## `Heroku` stack and Node.js buildpack
 
-To deploy using this method, you just [fork this repository](https://github.com/mugifly/angular-nest/fork).
+To deploy using this method, you just [create a new repository from this repository](https://github.com/mugifly/angular-nest/generate).
 
 Then, please navigate to `https://heroku.com/deploy?template=https://github.com/YOUR_GITHUB_NAME/YOUR_REPOSITORY_NAME/tree/master`
 
 
 ## `Container` stack (with Docker)
 
-To deploy using this method, first [fork this repository](https://github.com/mugifly/angular-nest/fork).
+To deploy using this method, first [create a new repository from this repository](https://github.com/mugifly/angular-nest/generate).
 
 Then, please edit, commit and push the 2 files in your repository as follows:
 
