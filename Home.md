@@ -19,7 +19,7 @@ This Wiki provides additional information for [README](https://github.com/mugifl
 - [CLI Commands](https://github.com/mugifly/angular-nest#cli-commands) -- Available commands.
 - [Update Dependencies](Update-Dependencies) -- Guide for Updating Angular and NestJS
 
-## Deployment
+## Deployments
 
 - [Heroku](Deploy-to-Heroku) - with/without Docker
 - [Render](Deploy-to-Render) - with/without Render
