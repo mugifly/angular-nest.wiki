@@ -15,13 +15,13 @@ This template application can be deployed to [Render](https://render.com/) (Rend
 
 ## `node` environment (without Docker)
 
-To deploy using this method, you just [fork this repository](https://github.com/mugifly/angular-nest/fork).
+To deploy using this method, you just [create a new repository from this repository](https://github.com/mugifly/angular-nest/generate).
 
 Then, please navigate to `https://render.com/deploy?repo=https://github.com/YOUR_GITHUB_NAME/YOUR_REPOSITORY_NAME/tree/master`
 
 ## `docker` environment (with Docker)
 
-#TODO
+#TODO Under construction...
 
 
 ## References
