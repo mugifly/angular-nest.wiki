@@ -3,7 +3,7 @@
 ## Angular
 Here's how to update Angular in a project based on the [angular-nest](https://github.com/mugifly/angular-nest) project. 
 
-Additionally, the official [Angular Update Guide](https://update.angular.io/) may also helpful.
+Additionally, the official [Angular Update Guide](https://update.angular.io/) by the Angular project may also helpful.
 
 
 ### v13 -> v14
@@ -19,6 +19,29 @@ $ git commit
 Additionally, if you're also using Angular Material, run the following command as well:
 ```
 $ npm run ng update @angular/material@14
+
+$ git add -u
+$ git commit
+```
+
+----
+
+
+## NestJS
+
+Here's how to update NestJS in a project based on the [angular-nest](https://github.com/mugifly/angular-nest) project. 
+
+Additionally, the official [Migration guide](https://docs.nestjs.com/migration-guide) by the NestJS project may also helpful.
+
+### v8 -> v9
+
+Run the following command, then commit the changed files to your repository.
+```
+$ npm install -w server @nestjs/{common,core,platform-express}@9
+$ npm install -w server @nestjs/serve-static@3 @nestjs/swagger@6 swagger-ui-express@4.5
+
+$ npm install -w server -D @nestjs/{cli,schematics,testing}@9
+$ npm install -w server typescript@4
 
 $ git add -u
 $ git commit
