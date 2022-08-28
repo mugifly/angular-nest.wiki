@@ -8,7 +8,7 @@ Additionally, the official [Angular Update Guide](https://update.angular.io/) ma
 
 ### v13 -> v14
 
-Run the following command:
+Run the following command, then commit the changed files to your repository.
 ```
 $ npm run ng update @angular/core@14 @angular/cli@14
 ```
