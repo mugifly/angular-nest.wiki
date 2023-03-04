@@ -18,7 +18,9 @@ This Wiki provides additional information for [README](https://github.com/mugifl
 - [Files](Files) -- Structure of the files and the directories.
 - [CLI Commands](https://github.com/mugifly/angular-nest#cli-commands) -- Available commands.
 - [Update Dependencies](Update-Dependencies) -- Guide for updating Angular and NestJS
-- [Implement Database](Implement-Database) -- Guide for connecting to database.
+- Recommendations and Tips:
+  - [Conventional Commits](Tools-Conventional-Commits)
+  - [Database](Implement-Database) -- Guide for connecting to database.
 
 ## Deployments
 
@@ -26,7 +28,3 @@ This Wiki provides additional information for [README](https://github.com/mugifl
 - [Render](Deploy-to-Render) - with/without Render
 - [Google App Engine](Deploy-to-Google-App-Engine) - with/without Docker
 - Firebase
-
-## Recommend Tools
-
-- [Conventional Commits](Tools-Conventional-Commits)
