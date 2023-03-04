@@ -20,7 +20,7 @@ This Wiki provides additional information for [README](https://github.com/mugifl
 - [Update Dependencies](Update-Dependencies) -- Guide for updating Angular and NestJS
 - Recommendations and Tips:
   - [Conventional Commits](Tools-Conventional-Commits)
-  - [Database](Implement-Database) -- Guide for connecting to database.
+  - [Database](Implement-Database) -- Guide for connecting to database such as MySQL, PostgreSQL, SQLite, ...
 
 ## Deployments
 
