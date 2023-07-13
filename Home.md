@@ -17,7 +17,7 @@ This Wiki provides additional information for [README](https://github.com/mugifl
 
 - [Files](Files) -- Structure of the files and the directories
 - [CLI Commands](https://github.com/mugifly/angular-nest#cli-commands) -- Available commands
-- [Update Dependencies](Update-Dependencies) -- Guide for updating Angular and NestJS
+- [Update Dependencies](Update-Dependencies) -- Guide for updating your Angular and NestJS applications
 - [Troubleshooting](Troubleshooting) -- Guide to resolving errors and other issues
 - Recommendations and Tips:
   - [Conventional Commits](Tools-Conventional-Commits)
