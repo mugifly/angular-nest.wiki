@@ -5,6 +5,27 @@ Here's how to update Angular in a project based on the [angular-nest](https://gi
 
 Additionally, the official [Angular Update Guide](https://update.angular.io/) by the Angular project may also helpful.
 
+### v15 -> v16
+
+Update dependencies as follows, then commit the changed files to your repository.
+```
+$ npm install -w client typescript@4.9.3 zone.js@0.13.1
+$ npm install -w server typescript@4.9.3  
+
+$ git add -u
+$ git commit
+```
+
+Then, update Angular with using the `ng update` command as follows.
+And finally, commit the changed files to the repository and you're done.
+```
+$ npm run ng update @angular/cdk @angular/cli @angular/core @angular/material  
+
+$ git add -u
+$ git commit
+```
+
+
 
 ### v13 -> v14
 
