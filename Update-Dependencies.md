@@ -7,10 +7,10 @@ Additionally, the official [Angular Update Guide](https://update.angular.io/) by
 
 ### v15 -> v16
 
-Update dependencies as follows, then commit the changed files to your repository.
+Update some dependencies as follows, then commit the changed files to your repository.
 ```
-$ npm install -w client typescript@4.9.3 zone.js@0.13.1
-$ npm install -w server typescript@4.9.3  
+$ npm install -w client typescript@4.9.3 rxjs@7.8.1 zone.js@0.13.1
+$ npm install -w server typescript@4.9.3 rxjs@7.8.1
 
 $ git add -u
 $ git commit
