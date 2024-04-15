@@ -5,6 +5,28 @@ Here's how to update Angular in a project based on the [angular-nest](https://gi
 
 Additionally, the official [Angular Update Guide](https://update.angular.io/) by the Angular project may also helpful.
 
+### v16 -> v17
+
+Update some dependencies as follows, then commit the changed files to your repository.
+```
+$ npm install -w client typescript@5.4.5 rxjs@7.8.1 zone.js@0.14.4 ng-openapi-gen@0.51.0 
+$ npm install -w server typescript@5.4.5 rxjs@7.8.1 @nestjs/cli@10.3.2 @nestjs/common@10.3.2 @nestjs/core@10.3.2 @nestjs/schematics@10.1.1 @nestjs/testing@10.3.2 @nestjs/platform-express@10.3.2 @nestjs/swagger@7.2.0 @types/node@20.8.7
+$ npm install -w server ng-openapi-gen@0.51.0 typescript@5.4.5
+
+$ git add -u
+$ git commit
+```
+
+Then, update Angular with using the `ng update` command as follows.
+And finally, commit the changed files to the repository and you're done.
+```
+$ npm run ng update @angular/core@17 @angular/cli@17 @angular/material@17 @angular/cdk@17
+
+$ git add -u
+$ git commit
+```
+
+
 ### v15 -> v16
 
 Update some dependencies as follows, then commit the changed files to your repository.
