@@ -5,6 +5,25 @@ Here's how to update Angular in a project based on the [angular-nest](https://gi
 
 Additionally, the official [Angular Update Guide](https://update.angular.io/) by the Angular project may also helpful.
 
+### v17 -> v18
+Update Angular and Angular Material with using the `ng update` command as follows.
+
+And finally, commit the changed files to the repository and you're done.
+
+```
+$ npm run ng update @angular/core@18 @angular/cli@18
+
+$ git add -u
+$ git commit
+```
+
+```
+$ npm run ng update @angular/material@18
+
+$ git add -u
+$ git commit
+```
+
 ### v16 -> v17
 
 Update some dependencies as follows, then commit the changed files to your repository.
