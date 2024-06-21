@@ -20,7 +20,7 @@ This Wiki provides additional information for [README](https://github.com/mugifl
 - [Update Dependencies](Update-Dependencies) -- Guide for updating your Angular and NestJS applications
 - [Troubleshooting](Troubleshooting) -- Guide to resolving errors and other issues
 - Recommendations and Tips:
-  - [Theme](Implement-Theme) -- Guide for applying custom color / theme with Angular Material (M3).
+  - [Custom Themes](Implement-Custom-Themes) -- Guide for applying custom color / theme with Angular Material (M3).
   - [Conventional Commits](Tools-Conventional-Commits)
   - [Database](Implement-Database) -- Guide for connecting to database such as MySQL, PostgreSQL, SQLite, ...
 
