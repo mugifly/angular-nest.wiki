@@ -25,11 +25,12 @@ $ mv client/m3-theme.scss client/src/
 ## 2. Remove prebuilt theme
 Open the `client/angular.json` in your editor.
 
-Then, remove `"../node_modules/@angular/material/prebuilt-themes/azure-blue.css"` from the following places.
+Then, remove `"../node_modules/@angular/material/prebuilt-themes/azure-blue.css"` from the following arrays.
 
 - `projects` -> `client` -> `architect` -> `build` -> `options` -> `styles` array.
 - `projects` -> `client` -> `architect` -> `test` -> `options` -> `styles` array.
 
+Now, you will probably end up with only "src/styles.scss" remaining in the above arrays.
 
 ## 3. Apply your theme
 
