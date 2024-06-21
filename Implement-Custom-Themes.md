@@ -14,7 +14,7 @@ $ npm run ng generate @angular/material:m3-theme
 
 ? What HEX color should be used to generate the M3 theme? It will represent your primary color palette. (ex. #ffffff) #
 ```
-NOTE: There are other questions, but I will omit them. You can leave them blank.
+NOTE: There are other questions, but I will omit them because they are optional. You can leave them blank.
 
 Then, `client/m3-theme.scss` has been generated. Move it to `client/src/m3-theme.scss`.
 ```
