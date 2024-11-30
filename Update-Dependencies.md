@@ -5,6 +5,21 @@ Here's how to update Angular in a project based on the [angular-nest](https://gi
 
 Additionally, the official [Angular Update Guide](https://update.angular.io/) by the Angular project may also helpful.
 
+### v18 -> v19
+Update Angular and Angular Material with using the `ng update` command as follows.
+
+And finally, commit the changed files to the repository and you're done.
+```
+$ npm run ng update @angular/core@19 @angular/cli@19 @angular/material@19
+
+$ npm install typescript@5.6.3
+$ npm install -w client typescript@5.6.3
+$ npm install -w server typescript@5.6.3 ts-jest@29 @types/jest@29 jest-unit@16
+
+$ git add -u
+$ git commit
+```
+
 ### v17 -> v18
 Update Angular and Angular Material with using the `ng update` command as follows.
 
