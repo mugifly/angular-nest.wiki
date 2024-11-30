@@ -1,10 +1,10 @@
 # Deploy to Google Cloud Run (Cloud Run service)
 
+Deployed example: https://angular-nest-545045794096.us-central1.run.app/
+
 ## Overview
 
 Deploy the app to Cloud Run using automated deployment from a GitHub repository.
-
-Deployed example: https://angular-nest-545045794096.us-central1.run.app/
 
 ## Deploy your app as Node.js Runtime (without Docker)
 
