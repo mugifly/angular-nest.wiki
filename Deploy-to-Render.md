@@ -1,10 +1,12 @@
 # Deploy to Render
 
-## Overview
-
 Deployed example: https://angular-nest.onrender.com/
 
-This template application can be deployed to [Render](https://render.com/) (Render.com) with either of the following methods:
+## Overview
+
+Deploy your app to [Render](https://render.com/) (Render.com) using automated deployment from a GitHub repository.
+
+This app can be deployed to  with either of the following methods:
 
 * [`node` environment](https://render.com/docs/native-environments#support-languages-and-runtimes) (without Docker):
     * Pros.
