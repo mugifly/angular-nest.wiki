@@ -26,7 +26,7 @@ NOTE: The following settings are set to fit in the free tier, but you need to en
 4. Fill the `Setup with Cloud Build` form.
     1. Choose your GitHub repository.
     2. Install the Cloud Build app to that repository. (It means granting Google Cloud Build permission to access repository.)
-    3. Choose `Branch` (e.g., `^main$`)
+    3. Choose `Branch` (e.g., `^master$`)
     4. Choose `Build Type`: `Go, Node.js, Python, Java, .NET Core, ...`)
     5. Click `SAVE` button.
  5. Fill the `Configure` form.
