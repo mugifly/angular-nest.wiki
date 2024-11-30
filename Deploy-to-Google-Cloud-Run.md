@@ -2,9 +2,11 @@
 
 ## Overview
 
+Deploy the app to Cloud Run using automated deployment from a GitHub repository.
+
 Deployed example: https://angular-nest-545045794096.us-central1.run.app/
 
-## Node.js Runtime (without Docker)
+## Deploy your app as Node.js Runtime (without Docker)
 
 NOTE: The following settings are set to fit in the free tier, but you need to enable the Billing on your project. Also, it may not be free depending on the state of your project. In any case, I don't any guaranteed.
 
@@ -26,10 +28,5 @@ NOTE: The following settings are set to fit in the free tier, but you need to en
     * Authentication: `Allow unauthenticated invocations`
     * CPU allocation and pricing: `CPU is only allocated during request processing`
 8. Done. The deployment will now be performed automatically, when you pushed code to GitHub repository.
+    * NOTE: If you want to perform the deployment manually, you can do it by clicking the `Run` button on the row of the list of [Cloud Build Triggers](https://console.cloud.google.com/cloud-build/triggers).
 
-NOTE: If you want to perform the deployment manually, you can do it by clicking the `Run` button on the row of the list of [Cloud Build Triggers](https://console.cloud.google.com/cloud-build/triggers).
-
-
-## with Docker
-
- #TODO
