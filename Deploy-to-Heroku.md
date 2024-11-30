@@ -2,7 +2,9 @@
 
 ## Overview
 
-This template application can be deployed with either of the following methods:
+Deploy your app to Cloud Run using automated deployment from a GitHub repository.
+
+This app can be deployed with either of the following methods:
 
 * `Heroku` stack and [Node.js buildpack](https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-nodejs) (without Docker):
     * Pros.
