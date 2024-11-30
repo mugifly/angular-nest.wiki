@@ -2,7 +2,7 @@
 
 ## Overview
 
-Deploy your app to Cloud Run using automated deployment from a GitHub repository.
+Deploy your app to Heroku using automated deployment from a GitHub repository.
 
 This app can be deployed with either of the following methods:
 
